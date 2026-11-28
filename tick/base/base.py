@@ -133,9 +133,6 @@ class BaseMeta(ABCMeta):
             If True, we attribute can be changed by the user. If not,
             then an error will be raise when trying to change it.
 
-        override : `bool`
-            Not implemented yet
-
         cpp_setter : `str` or `None`
             Name of the setter in the c++ object embedded in the class
             for the attribute
@@ -294,7 +291,7 @@ class BaseMeta(ABCMeta):
         class_name : `str`
             The name of the class (needed to create associated doc)
 
-        atts : `dict`
+        attrs : `dict`
             Dictionary of all futures attributes of the class
 
         Returns
