@@ -56,10 +56,10 @@ class ModelHawkes(ModelFirstOrder):
 
         Parameters
         ----------
-        events : `list` of `list` of `np.ndarray`
+        data : `list` of `list` of `np.ndarray`
             List of Hawkes processes realizations.
             Each realization of the Hawkes process is a list of n_node for
-            each component of the Hawkes. Namely `events[i][j]` contains a
+            each component of the Hawkes. Namely `data[i][j]` contains a
             one-dimensional `numpy.array` of the events' timestamps of
             component j of realization i.
             If only one realization is given, it will be wrapped into a list
